@@ -73,13 +73,17 @@ class GlobalApp {
         'GRCh37': {'none': null,
                    'chr':  'removeChr'},
         'GRCh38': {'none': 'addChr',
-                   'chr':  null}
+                   'chr':  null},
+        'T2T-CHM13v2.0': {'none': null,
+                          'chr':  null}
       },
       exomes: {
         'GRCh37': {'none': null,
                    'chr':  'removeChr'},
         'GRCh38': {'none': null,
-                   'chr':  'removeChr'}
+                   'chr':  'removeChr'},
+        'T2T-CHM13v2.0': {'none': null,
+                          'chr':  null}
       }
     }
 
@@ -151,11 +155,13 @@ class GlobalApp {
     var gnomADSource = {
       genomes: {
         'GRCh37': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/2.1.1/vcf/genomes/gnomad.genomes.r2.1.1.sites.CHROM-ALIAS.vcf.bgz',
-        'GRCh38': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/3.1/vcf/genomes/gnomad.genomes.v3.1.sites.chrCHROM-ALIAS.vcf.bgz'
+        'GRCh38': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/3.1/vcf/genomes/gnomad.genomes.v3.1.sites.chrCHROM-ALIAS.vcf.bgz',
+        'T2T-CHM13v2.0': prot + '://ftp.ensembl.org/pub/rapid-release/species/Homo_sapiens/GCA_009914755.4/ensembl/variation/2022_10/vcf/Homo_sapiens-GCA_009914755.4-2022_10-gnomad.vcf.gz'
       },
       exomes: {
         'GRCh37': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/2.1.1/vcf/exomes/gnomad.exomes.r2.1.1.sites.CHROM-ALIAS.vcf.bgz',
-        'GRCh38': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/2.1.1/liftover_grch38/vcf/exomes/gnomad.exomes.r2.1.1.sites.CHROM-ALIAS.liftover_grch38.vcf.bgz'
+        'GRCh38': prot + '://gnomad-public-us-east-1.s3.amazonaws.com/release/2.1.1/liftover_grch38/vcf/exomes/gnomad.exomes.r2.1.1.sites.CHROM-ALIAS.liftover_grch38.vcf.bgz',
+        'T2T-CHM13v2.0': prot + '://ftp.ensembl.org/pub/rapid-release/species/Homo_sapiens/GCA_009914755.4/ensembl/variation/2022_10/vcf/Homo_sapiens-GCA_009914755.4-2022_10-gnomad.vcf.gz'
       }
     }
     var theUrl = gnomADSource[sequencingScope][build];
@@ -168,11 +174,13 @@ class GlobalApp {
     var gnomADSource = {
       genomes: {
         'GRCh37': 'v2.1',
-        'GRCh38': 'v4'
+        'GRCh38': 'v4',
+        'T2T-CHM13v2.0': 'v3.1.2'
       },
       exomes: {
         'GRCh37': 'v2.1',
-        'GRCh38': 'v4'
+        'GRCh38': 'v4',
+        'T2T-CHM13v2.0': 'v3.1.2'
       }
     }
     var theUrl = gnomADSource[sequencingScope][build];
@@ -185,11 +193,13 @@ class GlobalApp {
     var gnomADFields = {
       genomes: {
         'GRCh37': 'AF,AN,AC,nhomalt_raw,AF_popmax,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas',
-        'GRCh38': 'AF,AN,AC,nhomalt-raw,AF_popmax,faf95_popmax,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas'
+        'GRCh38': 'AF,AN,AC,nhomalt-raw,AF_popmax,faf95_popmax,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas',
+        'T2T-CHM13v2.0': 'AF,AN,AC,nhomalt-raw,AF_popmax,faf95_popmax,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas'
       },
       exomes: {
         'GRCh37': 'AF,AN,AC,nhomalt_raw,AF_popmax,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas',
-        'GRCh38': 'AF,AN,AC,nhomalt_raw,AF_popmax,AF_fin,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas'
+        'GRCh38': 'AF,AN,AC,nhomalt_raw,AF_popmax,AF_fin,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas',
+        'T2T-CHM13v2.0': 'AF,AN,AC,nhomalt_raw,AF_popmax,AF_fin,AC_fin,AC_nfe,AC_oth,AC_amr,AC_afr,AC_asj,AC_eas,AC_sas,AN_fin,AN_nfe,AN_oth,AN_amr,AN_afr,AN_asj,AN_eas,AN_sas'
       }
     }
     return gnomADFields[sequencingScope][build];

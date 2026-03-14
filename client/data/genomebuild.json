@@ -584,6 +584,296 @@
             "alias": "GCF_000001405.[26-35]"
           }
         ]
+      },
+      {
+        "id": 27,
+        "idSpecies": 14,
+        "name": "T2T-CHM13v2.0",
+        "references": [
+          {
+            "id": 577,
+            "idGenomeBuild": 27,
+            "name": "1",
+            "length": 248387328,
+            "alias": "chr1",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.1.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr1.fa"
+          },
+          {
+            "id": 578,
+            "idGenomeBuild": 27,
+            "name": "2",
+            "length": 242696752,
+            "alias": "chr2",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.2.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr2.fa"
+          },
+          {
+            "id": 579,
+            "idGenomeBuild": 27,
+            "name": "3",
+            "length": 201105948,
+            "alias": "chr3",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.3.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr3.fa"
+          },
+          {
+            "id": 580,
+            "idGenomeBuild": 27,
+            "name": "4",
+            "length": 193574945,
+            "alias": "chr4",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.4.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr4.fa"
+          },
+          {
+            "id": 581,
+            "idGenomeBuild": 27,
+            "name": "5",
+            "length": 182045439,
+            "alias": "chr5",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.5.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr5.fa"
+          },
+          {
+            "id": 582,
+            "idGenomeBuild": 27,
+            "name": "6",
+            "length": 172126628,
+            "alias": "chr6",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.6.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr6.fa"
+          },
+          {
+            "id": 583,
+            "idGenomeBuild": 27,
+            "name": "7",
+            "length": 160567428,
+            "alias": "chr7",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.7.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr7.fa"
+          },
+          {
+            "id": 584,
+            "idGenomeBuild": 27,
+            "name": "8",
+            "length": 146259331,
+            "alias": "chr8",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.8.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr8.fa"
+          },
+          {
+            "id": 585,
+            "idGenomeBuild": 27,
+            "name": "9",
+            "length": 150617247,
+            "alias": "chr9",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.9.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr9.fa"
+          },
+          {
+            "id": 586,
+            "idGenomeBuild": 27,
+            "name": "10",
+            "length": 134758134,
+            "alias": "chr10",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.10.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr10.fa"
+          },
+          {
+            "id": 587,
+            "idGenomeBuild": 27,
+            "name": "11",
+            "length": 135127769,
+            "alias": "chr11",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.11.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr11.fa"
+          },
+          {
+            "id": 588,
+            "idGenomeBuild": 27,
+            "name": "12",
+            "length": 133324548,
+            "alias": "chr12",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.12.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr12.fa"
+          },
+          {
+            "id": 589,
+            "idGenomeBuild": 27,
+            "name": "13",
+            "length": 113566686,
+            "alias": "chr13",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.13.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr13.fa"
+          },
+          {
+            "id": 590,
+            "idGenomeBuild": 27,
+            "name": "14",
+            "length": 101161492,
+            "alias": "chr14",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.14.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr14.fa"
+          },
+          {
+            "id": 591,
+            "idGenomeBuild": 27,
+            "name": "15",
+            "length": 99753195,
+            "alias": "chr15",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.15.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr15.fa"
+          },
+          {
+            "id": 592,
+            "idGenomeBuild": 27,
+            "name": "16",
+            "length": 96330374,
+            "alias": "chr16",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.16.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr16.fa"
+          },
+          {
+            "id": 593,
+            "idGenomeBuild": 27,
+            "name": "17",
+            "length": 84276897,
+            "alias": "chr17",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.17.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr17.fa"
+          },
+          {
+            "id": 594,
+            "idGenomeBuild": 27,
+            "name": "18",
+            "length": 80542538,
+            "alias": "chr18",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.18.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr18.fa"
+          },
+          {
+            "id": 595,
+            "idGenomeBuild": 27,
+            "name": "19",
+            "length": 61707364,
+            "alias": "chr19",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.19.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr19.fa"
+          },
+          {
+            "id": 596,
+            "idGenomeBuild": 27,
+            "name": "20",
+            "length": 66210255,
+            "alias": "chr20",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.20.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr20.fa"
+          },
+          {
+            "id": 597,
+            "idGenomeBuild": 27,
+            "name": "21",
+            "length": 45090682,
+            "alias": "chr21",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.21.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr21.fa"
+          },
+          {
+            "id": 598,
+            "idGenomeBuild": 27,
+            "name": "22",
+            "length": 51324926,
+            "alias": "chr22",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.22.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chr22.fa"
+          },
+          {
+            "id": 599,
+            "idGenomeBuild": 27,
+            "name": "X",
+            "length": 154259566,
+            "alias": "chrX",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.X.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chrX.fa"
+          },
+          {
+            "id": 600,
+            "idGenomeBuild": 27,
+            "name": "Y",
+            "length": 62460029,
+            "alias": "chrY",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.Y.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chrY.fa"
+          },
+          {
+            "id": 601,
+            "idGenomeBuild": 27,
+            "name": "M",
+            "length": 16569,
+            "alias": "chrM",
+            "fastaPathEnsembl": "./data/references/homo_sapiens/T2T-CHM13v2.0/Homo_sapiens.T2T-CHM13v2.0.dna.chromosome.M.fa",
+            "fastaPathUCSC": "./data/references/homo_sapiens/T2T-CHM13v2.0/chrM.fa"
+          }
+        ],
+        "resources": [
+          {
+            "id": 69,
+            "idGenomeBuild": 27,
+            "type": "CLINVAR VCF S3",
+            "resource": "https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/annotation/liftover/chm13v2.0_ClinVar20220313.vcf.gz"
+          },
+          {
+            "id": 70,
+            "idGenomeBuild": 27,
+            "type": "CLINVAR VCF FTP",
+            "resource": "ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz"
+          },
+          {
+            "id": 71,
+            "idGenomeBuild": 27,
+            "type": "CLINVAR VCF OFFLINE",
+            "resource": "clinvar.T2T-CHM13v2.0.vcf.gz"
+          },
+          {
+            "id": 72,
+            "idGenomeBuild": 27,
+            "type": "CLINVAR EUTILS BASE POSITION",
+            "resource": "Base+Position"
+          },
+          {
+            "id": 73,
+            "idGenomeBuild": 27,
+            "type": "ENSEMBL URL",
+            "resource": "http://uswest.ensembl.org/Homo_sapiens/"
+          }
+        ],
+        "aliases": [
+          {
+            "id": 69,
+            "idGenomeBuild": 27,
+            "type": "UCSC",
+            "alias": "hs1"
+          },
+          {
+            "id": 70,
+            "idGenomeBuild": 27,
+            "type": "CLINVAR",
+            "alias": "cT2T"
+          },
+          {
+            "id": 71,
+            "idGenomeBuild": 27,
+            "type": "REFSEQ ASSEMBLY ACCESSION RANGE",
+            "alias": "GCF_009914755.4"
+          },
+          {
+            "id": 72,
+            "idGenomeBuild": 27,
+            "type": "",
+            "alias": "chm13"
+          }
+        ]
       }
     ]
   },

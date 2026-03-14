@@ -2219,6 +2219,8 @@ export default {
               source += " v4"
           } else if (this.genomeBuildHelper.getCurrentBuildName() == 'GRCh37') {
             source += " v2.1.1"
+          } else if (this.genomeBuildHelper.getCurrentBuildName() == 'T2T-CHM13v2.0') {
+            source += " v3.1.2"
           };
         }
 
@@ -2269,6 +2271,8 @@ export default {
             gnomAD.link += "?dataset=gnomad_r4"
           } else if (this.genomeBuildHelper.getCurrentBuildName() == 'GRCh37') {
             gnomAD.link += "?dataset=gnomad_r2_1"
+          } else if (this.genomeBuildHelper.getCurrentBuildName() == 'T2T-CHM13v2.0') {
+            // no dataset parameter needed
           };
 
           gnomAD.label = "Allele frequency"
